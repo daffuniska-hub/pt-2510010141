@@ -32,11 +32,11 @@ palindrom, Hanoi 3 cakram 7 langkah, 27 di indeks 4, 30 tidak ada.
 
 Folder `p12` di repository `pt-NPM` berisi `lab_rekursi.cpp`. Lihat Modul Pertemuan 12 bagian E.
 
-## Deklarasi AI
-Saya menggunakan ChatGPT dengan prompt :
-apa poin dari materi ini, apa maksud dari materinya, dimana seharusnya diletakkan dan digunakan, bagaimana cara memahami materi ini (dengan menyisipkan filenya).
-Umpan balik AI menjelaskan inti dari materi yaitu rekursi dan memberikan beberapa soal mengenai materi yang mana jika salah ia akan menjelaskan mengapa jawabannya bisa salah ataupun benar.
+## Deklarasi AI 
+- Saya menggunakan ChatGPT dengan prompt :
+    apa poin dari materi ini, apa maksud dari materinya, dimana seharusnya diletakkan dan digunakan, bagaimana cara memahami materi ini (dengan menyisipkan filenya).
+- Umpan balik AI menjelaskan inti dari materi yaitu rekursi dan memberikan beberapa soal mengenai materi yang mana jika salah ia akan menjelaskan mengapa jawabannya bisa salah  ataupun benar.
 
-saya ingin memahami maksud materi nya terlebih dahulu menggunakan AI dan mencoba bertanya berbagai fungsi yang ada didalam materi hingga saya paham kegunaannya dan dimana seharusnya diletakkan lalu saya mengerjakan tugas dengan dibantu ai untuk cek apakah ada kesalahan di dalam kodenya.
+saya ingin memahami maksud materi nya terlebih dahulu dengan menggunakan AI dan mencoba bertanya berbagai fungsi yang ada didalam materi hingga saya paham kegunaannya dan dimana seharusnya diletakkan tetapi tetap membaca dan cek materi didalam modul. lalu saya mengerjakan tugas dengan dibantu ai untuk cek apakah ada kesalahan di dalam kodenya.
 
 Tuliskan AI yang digunakan, prompt, dan umpan balik AI
